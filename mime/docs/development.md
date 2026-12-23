@@ -46,4 +46,4 @@ daomai run --path . tests/benchmarks/bench_mime.tg
 
 - The extension table is a port of the data of [mime_guess](https://github.com/abonander/mime_guess) 2.0.5 (MIT, [LICENSE-UPSTREAM](../LICENSE-UPSTREAM)), which itself is sourced from [MimeTypeMap](https://github.com/samuelneff/MimeTypeMap) and [mime-db](https://github.com/jshttp/mime-db) (both MIT).
 - `parse_media_type` and `format_media_type` follow the behaviour of the Go standard library [`mime`](https://go.dev/src/mime/mediatype.go) package (BSD-3-Clause, Go 1.27). The code is written fresh for Tigr and checked against Go output.
-- `parse_mime` implements the [MIME Sniffing Standard](https://mimesniff.spec.whatwg.org/) and is tested with web-platform-tests data (BSD-3-Clause).
+- `parse_mime` implements the [MIME Sniffing Standard](https://mimesniff.spec.whatwg.org/) and is tested with web-platform-tests data (BSD-3-Clause; notice in [tests/data/LICENSE-WPT](../../tests/data/LICENSE-WPT)).
